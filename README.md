@@ -1,5 +1,21 @@
 # Daf AI
 
+## Daf Ecosystem
+
+Official framework source:
+https://github.com/DoronAzulayPrograming/daf
+
+Official Daf website:
+https://daf.da-p.co.il
+
+AI knowledge repository:
+https://github.com/DoronAzulayPrograming/daf-ai
+
+Current framework version:
+1.2.0
+
+This repository provides the AI knowledge base used to help AI systems generate correct Daf applications.
+
 ## What is Daf AI
 
 Daf AI is a repository of source-aligned knowledge for the Daf PHP framework. It is intended to help AI systems such as ChatGPT, Codex, and editor assistants generate Daf code that matches the framework's real structure and APIs.

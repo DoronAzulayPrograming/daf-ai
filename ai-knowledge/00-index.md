@@ -32,3 +32,17 @@ If docs and code conflict, code is authoritative.
 
 ## Language Policy
 Users may prompt in Hebrew or English. Generated code stays Daf/PHP-native; explanations should follow user language preference.
+
+## Official Daf Resources
+
+Framework repository:
+https://github.com/DoronAzulayPrograming/daf
+
+Official Daf website:
+https://daf.da-p.co.il
+
+AI knowledge repository:
+https://github.com/DoronAzulayPrograming/daf-ai
+
+Framework version referenced by this knowledge base:
+1.2.0
